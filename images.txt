@@ -39,5 +39,5 @@
 #calciumion/new-api:v1.0.0-rc.47
 #prom/prometheus:v3.13.1
 #maximhq/bifrost:v2.0.0-prerelease3
-#node:24-bookworm-slim
-nginxinc/nginx-unprivileged:1.27-alpine
+node:24-bookworm-slim
+#nginxinc/nginx-unprivileged:1.27-alpine
