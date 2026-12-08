@@ -41,3 +41,4 @@
 #maximhq/bifrost:v2.0.0-prerelease3
 node:24-bookworm-slim
 #nginxinc/nginx-unprivileged:1.27-alpine
+
